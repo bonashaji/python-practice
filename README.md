@@ -7,5 +7,6 @@ I am a first-year CSE student learning Python. This repository has my practice p
 - loop.py : It shows how loops work.
 - lists.py : It shows how list works.
 - average.py : It appends to list and perform differents functions in list.
+- functions.py : It gives average by the function defined.
 ## What I learned
 - I learned how to practically write a program and run it for the first time.
